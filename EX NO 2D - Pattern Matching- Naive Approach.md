@@ -29,7 +29,7 @@ Output: Pattern found at index 0, Pattern found at index 9, Pattern found at ind
 
 ## Program:
 ```
-Program to assign cookies to children using Greedy Algorithm
+Program to perform Pattern Matching using Naive Approach
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
