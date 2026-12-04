@@ -41,7 +41,7 @@ Your goal is to maximize total profit while completing the maximum number of job
 
 ## Program:
 ```
-Program to assign cookies to children using Greedy Algorithm
+Program to solve Job Sequencing using Greedy Approach
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
