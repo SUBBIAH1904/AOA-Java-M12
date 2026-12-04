@@ -25,7 +25,7 @@ If it is not possible to reach the end, return -1.
 
 ## Program:
 ```
-Program to assign cookies to children using Greedy Algorithm
+Program to find minimum jumps to reach the end using Greedy Algorithm
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
