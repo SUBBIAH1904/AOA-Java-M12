@@ -25,7 +25,7 @@ using Manacher's Algorithm
 
 ## Program:
 ```
-Program to assign cookies to children using Greedy Algorithm
+Program to find longest palindromic substring using Manacher's Algorithm
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
